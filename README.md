@@ -1,7 +1,3 @@
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 # DigestAI
 
 ## Project contribution
@@ -73,3 +69,6 @@ Start the Gradio app locally:
 python digestai.py
 ```
 
+## License
+
+This project is licensed under the [MIT License](LICENSE).
